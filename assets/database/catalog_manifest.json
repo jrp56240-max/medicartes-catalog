@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_version": "2026-11",
-  "generated_at": "2026-11-10T04:39:53+00:00",
+  "catalog_version": "2026-12",
+  "generated_at": "2026-12-10T19:04:42+00:00",
   "database_file": "medicartes_catalog.db",
   "database_size": 10207232,
-  "sha256": "65597e8f3197c316ff93b8cd89730af99bf20463aaa5cb02f7b9423b8816fef4",
+  "sha256": "d7e578daa3ff1e0d2d3daafcc2894e6d49890ea9bf8166d34207ee938d8be371",
   "counts": {
     "specialties": 15845,
     "presentations": 0,
